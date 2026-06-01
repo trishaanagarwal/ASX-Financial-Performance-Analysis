@@ -1,11 +1,10 @@
 # ASX Listed Company Financial Performance Analysis
 
 ## Overview
-A data analysis project examining the performance of 16 ASX-listed companies 
-across 4 sectors (Banks, Mining, Healthcare, Retail) from 2022 to 2024.
+A data analysis project examining the performance of 16 ASX-listed companies across 4 sectors (Banks, Mining, Healthcare, Retail) from 2022 to 2024.
 
 ## Viewing the Notebook
-To view the rendered notebook with all charts, download the .ipynb file and open it locally in Jupyter or VS Code.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/trishaanagarwal/ASX-Financial-Performance-Analysis/blob/main/AXS-Financial-Performance-Analysis.ipynb)
 
 ## Tools Used
 - Python (pandas, numpy, plotnine)
